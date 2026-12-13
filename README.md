@@ -37,6 +37,10 @@ Pick attacks (DoS, PortScan, BruteForce, Slowloris, Social Panic, Fake News, Coo
 
 Reset anytime: `python reset.py`
 
+## Reading the dashboard
+
+The combined score and the convergence alert answer different questions. The score summarizes all three inputs. The alert checks whether network threat and social anger are both elevated. Review the individual signals alongside the overall status.
+
 ## How It Works
 
 - **IDS Engine**: RandomForest classifies traffic as BENIGN / DoS / PortScan / BruteForce
@@ -54,4 +58,8 @@ Reset anytime: `python reset.py`
 
 FastAPI · React + Vite + Tailwind · Recharts · scikit-learn · HuggingFace Transformers · WebSockets
 
-Aditya Basavaraj, CSE DEPARTMENT, GM UNIVERSITY, DAVANGERE
+CSE Department, GM University, Davangere
+
+## Author
+
+Aditya Basavaraj
