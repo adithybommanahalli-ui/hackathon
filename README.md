@@ -2,6 +2,12 @@
 
 Real-time cyber-social intelligence dashboard, plus attack simulator to stress-test it.
 
+## Illustrated walkthrough
+
+[![Read the combined crisis score on the dashboard](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/hackathon/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/hackathon/main/docs/walkthrough.mp4)
+
 ## Repo Structure
 
 ```
